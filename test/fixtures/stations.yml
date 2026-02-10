@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  race: one
+  label: MyString
+  lat: 9.99
+  lng: 9.99
+  position: 1
+  km_mark: 9.99
+  notes: MyText
+
+two:
+  race: two
+  label: MyString
+  lat: 9.99
+  lng: 9.99
+  position: 1
+  km_mark: 9.99
+  notes: MyText

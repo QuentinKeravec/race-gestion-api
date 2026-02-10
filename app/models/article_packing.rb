@@ -1,0 +1,2 @@
+class ArticlePacking < ApplicationRecord
+end

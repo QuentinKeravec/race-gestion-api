@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  label: MyString
+  starts_at: 2025-12-02 16:28:46
+  ends_at: 2025-12-02 16:28:46
+  archived: false
+  city: MyString
+  user: one
+
+two:
+  label: MyString
+  starts_at: 2025-12-02 16:28:46
+  ends_at: 2025-12-02 16:28:46
+  archived: false
+  city: MyString
+  user: two
